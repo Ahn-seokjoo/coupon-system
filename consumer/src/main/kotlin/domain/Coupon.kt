@@ -8,7 +8,6 @@ import jakarta.persistence.Id
 @Entity
 class Coupon(
     val userId: Long,
-    val couponType: Long,
 ) {
     @Id
     @GeneratedValue(strategy = GenerationType.IDENTITY)
