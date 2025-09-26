@@ -9,6 +9,6 @@ class CouponCreateProducer(
 ) {
 
     fun create(userId: Long) {
-        kafkaTemplate.send("coupon_create", userId.toString()).get()
+        kafkaTemplate.send("coupon_create", userId.toString())
     }
 }
