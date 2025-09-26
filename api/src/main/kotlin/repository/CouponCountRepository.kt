@@ -5,7 +5,7 @@ import org.springframework.stereotype.Repository
 
 @Repository
 class CouponCountRepository(
-    private val redisTemplate: RedisTemplate<String, String>,
+    private val redisTemplate: RedisTemplate<String, Long>,
 ) {
     fun increment(): Long? {
         return redisTemplate
